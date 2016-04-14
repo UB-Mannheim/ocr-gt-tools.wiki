@@ -52,5 +52,35 @@ Available Variables (**Required**):
 * Name (en): Lowercase e stressed with macron
 * Notes (de): 
 * Sample: ![e-with-macron](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-tilde.png)
-*
-<!-- TODO -->
+
+## e-with-acute
+
+* Base Letter: e
+* Name (de): Kleines e betont mit Akut
+* Name (en): Lowercase e stressed with acute
+* Notes (de): 
+* Sample:
+
+## e-with-grave
+
+* Base Letter: e
+* Name (de): Kleines e betont mit Gravis
+* Name (en): Lowercase e stressed with grave
+* Notes (de):
+* Sample:
+
+## e-with-circumflex
+
+* Base Letter: e
+* Name (de): Kleines e betont mit Circumflex
+* Name (en): Lowercase e stressed with circumflex
+* Notes (de): 
+* Sample:
+
+## e-with-caron
+
+* Base Letter: e
+* Name (de): Kleines e betont mit Hatschek
+* Name (en): Lowercase e stressed with caron
+* Notes (de): 
+* Sample:
