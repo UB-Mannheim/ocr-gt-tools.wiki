@@ -111,7 +111,7 @@ Available Variables (**Required**):
 
 * Base Letter: e
 * Appearance: ë	
-* Name (de): Kleines e betont mit Trema
+* Name (de): Kleines e betont mit Trema/Umlaut
 * Name (en): Lowercase e stressed with diaeresis
 * Sample: [![e-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Transliteration: 00EB
@@ -159,8 +159,16 @@ Available Variables (**Required**):
 
 * Base Letter: u
 * Appearance: ü
-* Name (de): Kleines u betont mit Trema
+* Name (de): Kleines u betont mit Trema/Umlaut
 * Name (en): Lowercase u stressed with diaeresis
-* Sample: [![u-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
-* Shortcut (win): `^`-`a`
-* Transliteration: 00E2
+* Sample: ![u-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-diaeresis.png)
+* Transliteration: 00FC
+
+## i-with-diaeresis
+
+* Base Letter: i
+* Appearance: ï
+* Name (de): Kleines i betont mit Trema/Umlaut
+* Name (en): Lowercase i stressed with diaeresis
+* Sample: [![i-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/i-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
+* Transliteration: 00EF
