@@ -5,3 +5,6 @@ Most of those special characters, concretely all diacritical signs and abbreviat
 
 ## Ligatures
 
+## Abbreviations
+
+## Diacritics
