@@ -181,4 +181,20 @@ Available Variables (**Required**):
 * Sample: [![o-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/o-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
 * Transliteration: 00F4
 
+## capital-ligature-ae
+
+* Base Letter: A, E
+* Appearance: Æ
+* Name (de): Große AE-Ligatur
+* Name (en): Uppercae AE-ligature
+* Sample: [![capital-ligature-ae](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/capital-ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/624/?cHash=f1b2b162b8c7fe2d4fe9b1a7981a4643)
+* Transliteration: 00C6
+
+## ligature-st
+
+* Base Letter: s, t 
+* Name (de): st-ligatur mit scharfem S
+* Name (en): st-ligature with sharp s
+* Sample: [![ligature-st](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
+
 
