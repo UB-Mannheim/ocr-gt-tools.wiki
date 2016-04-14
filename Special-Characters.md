@@ -12,6 +12,8 @@ Multiple values are separated by semicolon `;`).
 
 All variable names that have free text values must be suffixed with the 2-letter language code in brackets, e.g. ` (en)`.
 
+Upload all samples to the [`ocr-characters` folder of the ubma-screenshots project](https://github.com/UB-Mannheim/ubma-screenshots) and link them from there.
+
 ```
       Language
         /\
@@ -23,11 +25,14 @@ All variable names that have free text values must be suffixed with the 2-letter
 
 Available Variables (**Required**):
 
-* **`Base Letter`**: A List of related letters, available in ASCII or Unicode (e.g. the unaccented version)
-* `Related`: Links to related entries in this page.
-* **`Name (en|de)`**: Human readable name of the letter, qualified by language (for display)
-* `Notes (en|de)`: Notes, can include links
+* **`Transliteration`**: The Unicode letter or letter combination to use, as is
 * **`Sample`**: One or more sample images, consisting of an `<a>` that links to the *landing page* that contains this sample and inside the link, an `<img>` with the actual letter. You can use [Markdown for this, if you wish](http://meta.stackexchange.com/a/38917/316303).
+* **`Base Letter`**: A List of related letters, available in ASCII or Unicode (e.g. the unaccented version)
+* **`Name (en|de)`**: Human readable name of the letter, qualified by language (for display)
+* `Shortcut (Windows)`: Keyboard shortcut to produce the letter in Windows
+* `Shortcut (Linux)`: Keyboard shortcut to produce the letter in Linux
+* `Related`: Links to related entries in this page.
+* `Notes (en|de)`: Notes, can include links
 
 <!-- begin data -->
 
