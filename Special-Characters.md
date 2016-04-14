@@ -100,3 +100,14 @@ Available Variables (**Required**):
 * Sample: [![a-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (win): `[shift]`+`[acute]`-`a`
 * Transliteration: 00E0
+
+## e-with-cedilla
+
+* Base Letter: e
+* Letter: ȩ
+* Name (de): Kleines a betont mit Cedille
+* Name (en): Lowercase e stressed with cedilla
+* Notes (de): 
+* Sample: [![e-with-cedilla](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/w-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
+* Shortcut (win): `[alt gr]`+`[acute]`-`e`
+* Transliteration: 0229
