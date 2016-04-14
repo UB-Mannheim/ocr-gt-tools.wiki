@@ -84,3 +84,11 @@ Available Variables (**Required**):
 * Name (en): Lowercase e stressed with caron
 * Notes (de): 
 * Sample:
+
+## a-with-grave
+
+* Base Letter: a
+* Name (de): Kleines a betont mit Gravis
+* Name (en): Lowercase e stressed with grave
+* Notes (de): 
+* Sample: [![a-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
