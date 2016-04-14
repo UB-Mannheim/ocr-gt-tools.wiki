@@ -2,7 +2,7 @@
 
 Start every letter with a second-level heading (`##`)
 
-Use the [Unicode name](http://unicode.org/charts/charindex.html) as the title
+Use a unique, short description of the letter as the heading. Use only lowercase letters and hyphens, no spaces (this makes it easy to link.
 
 In the section use one bulleted `* ` list.
 
@@ -21,13 +21,13 @@ All variable names that have free text values must be suffixed with the 2-letter
   Variable     Values
 ```
 
-Available Variables:
+Available Variables (**Required**):
 
-* `Base Letter`: A List of related letters, available in ASCII or Unicode (e.g. the unaccented version)
-* `Related`: Titles of related characters. Relate
-* `Name (en|de)`: Human readable name of the letter, qualified by language (for display)
-* `Notes (en|de)`: Notes, can include links to other entries in the page
-* `Sample`: One or more sample images, consisting of an `<a>` that links to the *landing page* that contains this sample and inside the link, an `<img>` with the actual letter. You can use [Markdown for this, if you wish](http://meta.stackexchange.com/a/38917/316303).
+* **`Base Letter`**: A List of related letters, available in ASCII or Unicode (e.g. the unaccented version)
+* `Related`: Links to related entries in this page.
+* **`Name (en|de)`**: Human readable name of the letter, qualified by language (for display)
+* `Notes (en|de)`: Notes, can include links
+* **`Sample`**: One or more sample images, consisting of an `<a>` that links to the *landing page* that contains this sample and inside the link, an `<img>` with the actual letter. You can use [Markdown for this, if you wish](http://meta.stackexchange.com/a/38917/316303).
 
 <!-- begin data -->
 
