@@ -150,7 +150,17 @@ Available Variables (**Required**):
 * Base Letter: a
 * Appearance: â
 * Name (de): Kleines a betont mit Circumflex
-* Name (en): Lowercase a stresses with circumflex
+* Name (en): Lowercase a stressed with circumflex
 * Sample: [![a-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
+* Shortcut (win): `^`-`a`
+* Transliteration: 00E2
+
+## u-with-diaeresis
+
+* Base Letter: u
+* Appearance: ü
+* Name (de): Kleines u betont mit Trema
+* Name (en): Lowercase u stressed with diaeresis
+* Sample: [![u-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
 * Shortcut (win): `^`-`a`
 * Transliteration: 00E2
