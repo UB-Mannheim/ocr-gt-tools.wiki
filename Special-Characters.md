@@ -39,7 +39,7 @@ Available Variables (**Required**):
 ## e-with-tilde
 
 * Base Letter: e
-* Related: [e-with-macron](## e-with-macron)
+* Related: [e-with-macron](#e-with-macron)
 * Name (de): Kleines e betont mit Tilde
 * Name (en): Lowercase e stressed with tilde
 * Sample: [![e-with-tilde](https://github.com/UB-Mannheim/ubma-screenshots/raw/ocr-characters/ocr-characters/e-stressed-tilde.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
