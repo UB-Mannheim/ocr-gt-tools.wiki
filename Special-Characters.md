@@ -121,7 +121,7 @@ Available Variables (**Required**):
 * Base Letter: u
 * Letter: û
 * Name (de): Kleines u betont mit Circumflex
-* Name (en): Lowercase a stressed with circumflex
+* Name (en): Lowercase u stressed with circumflex
 * Sample: [![u-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (win): `^`-`u`
 * Transliteration: 00FB
