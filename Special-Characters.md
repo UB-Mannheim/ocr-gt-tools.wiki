@@ -72,7 +72,7 @@ Available Variables (**Required**):
 ## e-with-circumflex
 
 * Base Letter: e
-* Letter: ê
+* Appearance: ê
 * Name (de): Kleines e betont mit Circumflex
 * Name (en): Lowercase e stressed with circumflex
 * Sample: [![e-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
@@ -90,7 +90,7 @@ Available Variables (**Required**):
 ## a-with-grave
 
 * Base Letter: a
-* Letter: à
+* Appearance: à
 * Name (de): Kleines a betont mit Gravis
 * Name (en): Lowercase e stressed with grave
 * Sample: [![a-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
@@ -100,7 +100,7 @@ Available Variables (**Required**):
 ## c-with-cedilla
 
 * Base Letter: c
-* Letter: ç
+* Appearance: ç
 * Name (de): Kleines a betont mit Cedille
 * Name (en): Lowercase e stressed with cedilla
 * Sample: [![c-with-cedilla](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/c-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
@@ -110,7 +110,7 @@ Available Variables (**Required**):
 ## e-with-diaeresis
 
 * Base Letter: e
-* Letter: ë	
+* Appearance: ë	
 * Name (de): Kleines e betont mit Trema
 * Name (en): Lowercase e stressed with diaeresis
 * Sample: [![e-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
@@ -119,7 +119,7 @@ Available Variables (**Required**):
 ## u-with-circumflex
 
 * Base Letter: u
-* Letter: û
+* Appearance: û
 * Name (de): Kleines u betont mit Circumflex
 * Name (en): Lowercase u stressed with circumflex
 * Sample: [![u-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
@@ -129,9 +129,28 @@ Available Variables (**Required**):
 ## e-with-grave
 
 * Base Letter: e
-* Letter: è
+* Appearance: è
 * Name (de): Kleines e betont mit Gravis
 * Name (en): Lowercase u stressed with grave
 * Sample: [![e-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (win): `[shift]`+`[acute]`-`e`
 * Transliteration: 00E8
+
+## ligature-ct
+
+* Base Letter: c; t
+* Name (de): ct-Ligatur
+* Name (en): ct-ligature
+* Sample: [![ligature-ct](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/ligature-ct.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Notes (de): Konsonantische Ligaturen werden grundsätzlich gespalten
+* Notes (en): Consonantal ligatures are principally to be split
+
+## a-with-circumflex
+
+* Base Letter: a
+* Appearance: â
+* Name (de): Kleines a betont mit Circumflex
+* Name (en): Lowercase a stresses with circumflex
+* Sample: [![a-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
+* Shortcut (win): `^`-`a`
+* Transliteration: 00E2
