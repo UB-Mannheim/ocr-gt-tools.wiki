@@ -125,3 +125,13 @@ Available Variables (**Required**):
 * Sample: [![u-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (win): `^`-`u`
 * Transliteration: 00FB
+
+## e-with-grave
+
+* Base Letter: e
+* Letter: è
+* Name (de): Kleines e betont mit Gravis
+* Name (en): Lowercase u stressed with grave
+* Sample: [![e-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Shortcut (win): `[shift]`+`[acute]`-`e`
+* Transliteration: 00E8
