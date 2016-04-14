@@ -172,3 +172,14 @@ Available Variables (**Required**):
 * Name (en): Lowercase i stressed with diaeresis
 * Sample: [![i-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/i-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
 * Transliteration: 00EF
+
+## o-with-circumflex
+
+* Base Letter: o
+* Appearance: ô
+* Name (de): Kleines o betont mit Circumflex
+* Name (en): Lowercase i stressed with circumflex
+* Sample: [![o-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/o-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
+* Transliteration: 00F4
+
+
