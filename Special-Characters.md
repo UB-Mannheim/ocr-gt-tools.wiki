@@ -107,13 +107,13 @@ Available Variables (**Required**):
 * Shortcut (win): `[alt gr]`+`[acute]`-`c`
 * Transliteration: 00E7
 
-## e-with-diaresis
+## e-with-diaeresis
 
 * Base Letter: e
 * Letter: ë	
 * Name (de): Kleines e betont mit Trema
-* Name (en): Lowercase e stressed with diaresis
-* Sample: [![e-with-diaresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-diaresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Name (en): Lowercase e stressed with diaeresis
+* Sample: [![e-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Transliteration: 00EB
 
 ## u-with-circumflex
