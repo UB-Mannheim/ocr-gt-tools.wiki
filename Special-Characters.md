@@ -39,12 +39,22 @@ Available Variables (**Required**):
 ## e-with-tilde
 
 * Base Letter: e
-* Related: LATIN SMALL LETTER E WITH MACRO
+* Related: LATIN SMALL LETTER E WITH MACRON
 * Name (de): Kleines e betont mit Tilde
 * Name (en): Lowercase e stressed with tilde
 * Notes (de): Vermutlich dasselbe wie [#e-with-macron](#e-with-macron)
 * Sample: [![Foo](https://github.com/UB-Mannheim/ubma-screenshots/raw/ocr-characters/ocr-characters/e-stressed-tilde.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
+* Shortcut
+* 
+* 
+* 
 
 ## e-with-macron
 
+* Base Letter: e
+* Related: LATIN SMALL LETTER E WITH MACRON
+* Name (de)
+* Name (en)
+* Notes (de9
+*
 <!-- TODO -->
