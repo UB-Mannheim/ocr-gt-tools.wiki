@@ -80,7 +80,7 @@ Available Variables (**Required**):
 * Notes (de): 
 * Sample: [![e-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (linux): `^`-`e`
-* Unicode: 00EA
+* Transliteration: 00EA
 
 ## e-with-caron
 
@@ -99,4 +99,4 @@ Available Variables (**Required**):
 * Notes (de): 
 * Sample: [![a-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (win): `[shift]`+`[acute]`-`a`
-* Unicode: 00E0
+* Transliteration: 00E0
