@@ -2,15 +2,15 @@
 
 Start every letter with a second-level heading (`##`)
 
-Use a unique, short description of the letter as the heading. Use only lowercase letters and hyphens, no spaces (this makes it easy to link.
+Use a unique, short description of the letter as the heading. Use only lowercase letters and hyphens, no spaces (this makes it easy to link).
 
 In the section use one bulleted `* ` list.
 
-Every list item contains of a variable name and one or more values, separated by colon `:`.
+Every list item contains of a variable name (label) and one or more values, separated by colon `:`.
 
-Multiple values are separated by semicolon `;`).
+Multiple values are separated by semicolon `;`.
 
-All variable names that have free text values must be suffixed with the 2-letter language code in brackets, e.g. ` (en)`.
+All variable names that have free text values must be suffixed with the [2-letter language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) in brackets, e.g. ` (en)`.
 
 Upload all samples to the [`ocr-characters` folder of the ubma-screenshots project](https://github.com/UB-Mannheim/ubma-screenshots) and link them from there.
 
@@ -23,7 +23,7 @@ Upload all samples to the [`ocr-characters` folder of the ubma-screenshots proje
   Variable     Values
 ```
 
-Available Variables (**Required**):
+These variables are available (**required**):
 
 * **`Transliteration`**: The Unicode letter or letter combination to use, as is
 * **`Sample`**: One or more sample images, consisting of an `<a>` that links to the *landing page* that contains this sample and inside the link, an `<img>` with the actual letter. You can use [Markdown for this, if you wish](http://meta.stackexchange.com/a/38917/316303).
