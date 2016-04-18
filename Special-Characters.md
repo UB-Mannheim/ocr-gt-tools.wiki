@@ -36,15 +36,6 @@ These variables are available (**required**):
 
 <!-- begin data -->
 
-## e-with-tilde
-
-* Recognition: ẽ
-* Base Letter: e
-* Related: [e-with-macron](#e-with-macron)
-* Name (de): Kleines e betont mit Tilde
-* Name (en): Lowercase e stressed with tilde
-* Sample:
-
 ## e-with-macron
 
 * Recognition: ē
