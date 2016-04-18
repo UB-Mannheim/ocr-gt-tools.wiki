@@ -211,7 +211,7 @@ These variables are available (**required**):
 ## superscripted-9
 
 * Recognition: ꝰ
-* Base Letters: 9; '
+* Base Letter: 9; '
 * Name (de): Hochgestellte 9 als Vorläufer des Apostrophs
 * Name (en): Superscripted 9 as precedant of the apostrophe
 * Sample: [![superscripted-9](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/superscripted-9.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/445481072/max/445481072_0024.jpg)
