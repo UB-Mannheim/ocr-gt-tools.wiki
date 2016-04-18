@@ -62,8 +62,8 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Gravis
 * Name (en): Lowercase e stressed with grave
 * Notes (de):
-* Sample:
-* Shortcut (Windows): <kbd>Shift</kbd>+<kbd>´</kbd>-<kbd>e</kbd>
+* Sample: [![e-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://raw.githubusercontent.com/UB-Mannheim/ubma-screenshots/ocr-characters/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
+* Shortcut (Windows): (<kbd>Shift</kbd>+<kbd>´</kbd>)<kbd>e</kbd>
 
 ## e-with-circumflex
 
@@ -109,15 +109,6 @@ These variables are available (**required**):
 * Name (en): Lowercase u stressed with circumflex
 * Sample: [![u-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (Windows): `^`-`u`
-
-## e-with-grave
-
-* Recognition: è
-* Base Letter: e
-* Name (de): Kleines e betont mit Gravis
-* Name (en): Lowercase u stressed with grave
-* Sample: [![e-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
-* Shortcut (Windows): `[shift]`+`[acute]`-`e`
 
 ## ligature-ct
 
