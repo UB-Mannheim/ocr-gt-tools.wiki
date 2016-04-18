@@ -168,3 +168,13 @@ These variables are available (**required**):
 * Name (de): st-ligatur mit scharfem S
 * Name (en): st-ligature with sharp s
 * Sample: [![ligature-st](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
+
+
+## superscripted-9
+
+* Recognition: ꝰ
+* Base Letters: 9; '
+* Name (de): Hochgestellte 9 als Vorläufer des Apostrophs
+* Name (en): Superscripted 9 as precedant of the apostrophe
+* Sample: [![superscripted-9](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/superscripted-9.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/445481072/max/445481072_0024.jpg)
+* Notes (de): Steht für `os`, `us`, `is` oder `s` (Genitiv, Wortendung), vgl. https://en.wikipedia.org/wiki/Scribal_abbreviation#Marks_with_independent_meaning
