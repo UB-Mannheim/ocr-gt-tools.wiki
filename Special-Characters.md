@@ -168,6 +168,45 @@ These variables are available (**required**):
 * Name (en): st-ligature with sharp s
 * Sample: [![ligature-st](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
 
+## ligature-ff
+
+* Recognition: ff
+* Base Letter: ff; f; ﬀ
+* Name (de): ff-Ligatur
+* Name (en): ff-ligatur
+* Sample: [![ligature-ff](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-ff.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+
+## ligatur-ss
+
+* Recognition: ss
+* Base Letter: ss; ff; s; ſſ
+* Name (de): ss-Ligatur mit langem s
+* Name (en): ss-litagur with sharp s
+* Sample: [![ligatur-ss](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-ss.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+
+## ligatur-fi
+
+* Recognition: fi
+* Base Letter: fi; ﬁ
+* Name (de): fi-Ligatur
+* Name (en): fi-litagur
+* Sample: [![ligatur-fi](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-fi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/425459462/max/425459462_0882.jpg)
+
+## ligatur-si
+
+* Recognition: si
+* Base Letter: si; ſi
+* Name (de): si-Ligatur mit langem s
+* Name (en): si-litagur with sharp s
+* Sample: [![ligatur-si](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-si.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+
+## ligatur-ssi
+
+* Recognition: ssi
+* Base Letter: ssi; ſſi
+* Name (de): ssi-Ligatur mit langem s
+* Name (en): ssi-litagur with sharp s
+* Sample: [![ligatur-ssi](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-ssi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 ## superscripted-9
 
 * Recognition: ꝰ
