@@ -38,7 +38,7 @@ These variables are available (**required**):
 
 ## a-with-circumflex
 
-* Recogntion: â
+* Recognition: â
 * Base Letter: a
 * Name (de): Kleines a betont mit Circumflex
 * Name (en): Lowercase a stressed with circumflex
@@ -119,7 +119,7 @@ These variables are available (**required**):
 
 ## o-with-circumflex
 
-* Recogntion: ô
+* Recognition: ô
 * Base Letter: o
 * Name (de): Kleines o betont mit Circumflex
 * Name (en): Lowercase i stressed with circumflex
@@ -162,7 +162,7 @@ These variables are available (**required**):
 
 ## ligature-st
 
-* Recogntion: st
+* Recognition: st
 * Base Letter: st; s; t
 * Name (de): st-ligatur mit scharfem S
 * Name (en): st-ligature with sharp s
