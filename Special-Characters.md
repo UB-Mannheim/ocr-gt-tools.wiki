@@ -42,7 +42,7 @@ These variables are available (**required**):
 * Base Letter: a
 * Name (de): Kleines a betont mit Circumflex
 * Name (en): Lowercase a stressed with circumflex
-* Sample: [![a-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
+* Sample: [![a-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
 * Shortcut (Windows): <kbd>^</kbd><kbd>a</kbd>
 
 ## a-with-grave
@@ -51,7 +51,7 @@ These variables are available (**required**):
 * Base Letter: a
 * Name (de): Kleines a betont mit Gravis
 * Name (en): Lowercase e stressed with grave
-* Sample: [![a-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
+* Sample: [![a-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): (<kbd>shift</kbd>+<kbd>´</kbd>)<kbd>a</kbd>
 
 ## c-with-cedilla
@@ -60,7 +60,7 @@ These variables are available (**required**):
 * Base Letter: c
 * Name (de): Kleines a betont mit Cedille
 * Name (en): Lowercase e stressed with cedilla
-* Sample: [![c-with-cedilla](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/c-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
+* Sample: [![c-with-cedilla](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/c-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): (<kbd>alt gr</kbd>+<kbd>´</kbd>)<kbd>c</kbd>
 
 ## e-with-acute
@@ -69,7 +69,7 @@ These variables are available (**required**):
 * Base Letter: e
 * Name (de): Kleines e betont mit Akut
 * Name (en): Lowercase e stressed with acute
-* Sample: [![e-with-acute](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-acute.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
+* Sample: [![e-with-acute](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-acute.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): <kbd>´</kbd><kbd>e</kbd>
 
 ## e-with-circumflex
@@ -78,7 +78,7 @@ These variables are available (**required**):
 * Base Letter: e
 * Name (de): Kleines e betont mit Circumflex
 * Name (en): Lowercase e stressed with circumflex
-* Sample: [![e-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
+* Sample: [![e-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): <kbd>^</kbd><kbd>e</kbd>
 * Shortcut (Linux): <kbd>^</kbd><kbd>e</kbd>
 
@@ -88,7 +88,7 @@ These variables are available (**required**):
 * Base Letter: e
 * Name (de): Kleines e betont mit Trema/Umlaut
 * Name (en): Lowercase e stressed with diaeresis
-* Sample: [![e-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Sample: [![e-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 
 ## e-with-grave
 
@@ -96,7 +96,7 @@ These variables are available (**required**):
 * Base Letter: e
 * Name (de): Kleines e betont mit Gravis
 * Name (en): Lowercase e stressed with grave
-* Sample: [![e-with-grave](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://raw.githubusercontent.com/UB-Mannheim/ubma-screenshots/ocr-characters/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
+* Sample: [![e-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
 * Shortcut (Windows): (<kbd>Shift</kbd>+<kbd>´</kbd>)<kbd>e</kbd>
 
 ## e-with-macron
@@ -105,7 +105,7 @@ These variables are available (**required**):
 * Base Letter: e
 * Name (de): Kleines e betont mit Makron
 * Name (en): Lowercase e stressed with macron
-* Sample: [![e-with-macron](https://github.com/UB-Mannheim/ubma-screenshots/raw/ocr-characters/ocr-characters/e-with-tilde.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
+* Sample: [![e-with-macron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-tilde.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>7</kbd><kbd>5</kbd>
 * Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>1</kbd><kbd>3</kbd>
 
@@ -115,7 +115,7 @@ These variables are available (**required**):
 * Base Letter: i
 * Name (de): Kleines i betont mit Trema/Umlaut
 * Name (en): Lowercase i stressed with diaeresis
-* Sample: [![i-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/i-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
+* Sample: [![i-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/i-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
 
 ## o-with-circumflex
 
@@ -123,7 +123,7 @@ These variables are available (**required**):
 * Base Letter: o
 * Name (de): Kleines o betont mit Circumflex
 * Name (en): Lowercase i stressed with circumflex
-* Sample: [![o-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/o-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
+* Sample: [![o-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
 
 ## u-with-circumflex
 
@@ -131,7 +131,7 @@ These variables are available (**required**):
 * Base Letter: u
 * Name (de): Kleines u betont mit Circumflex
 * Name (en): Lowercase u stressed with circumflex
-* Sample: [![u-with-circumflex](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Sample: [![u-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (Windows): <kbd>^</kbd><kbd>u</kbd>
 
 ## u-with-diaeresis
@@ -140,7 +140,7 @@ These variables are available (**required**):
 * Base Letter: u
 * Name (de): Kleines u betont mit Trema/Umlaut
 * Name (en): Lowercase u stressed with diaeresis
-* Sample: ![u-with-diaeresis](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/u-with-diaeresis.png)
+* Sample: ![u-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-diaeresis.png)
 
 ## ligature-ct
 
@@ -148,7 +148,7 @@ These variables are available (**required**):
 * Base Letter: ct; c; t
 * Name (de): ct-Ligatur
 * Name (en): ct-ligature
-* Sample: [![ligature-ct](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/ligature-ct.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Sample: [![ligature-ct](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ct.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Notes (de): Konsonantische Ligaturen werden grundsätzlich gespalten
 * Notes (en): Consonantal ligatures are principally to be split
 
@@ -158,7 +158,7 @@ These variables are available (**required**):
 * Base Letter: AE; A; E
 * Name (de): Große AE-Ligatur
 * Name (en): Uppercae AE-ligature
-* Sample: [![capital-ligature-ae](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/capital-ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/624/?cHash=f1b2b162b8c7fe2d4fe9b1a7981a4643)
+* Sample: [![capital-ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/capital-ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/624/?cHash=f1b2b162b8c7fe2d4fe9b1a7981a4643)
 
 ## ligature-st
 
@@ -166,7 +166,7 @@ These variables are available (**required**):
 * Base Letter: st; s; t
 * Name (de): st-ligatur mit scharfem S
 * Name (en): st-ligature with sharp s
-* Sample: [![ligature-st](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
+* Sample: [![ligature-st](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
 
 ## ligature-ff
 
@@ -174,7 +174,7 @@ These variables are available (**required**):
 * Base Letter: ff; f; ﬀ
 * Name (de): ff-Ligatur
 * Name (en): ff-ligatur
-* Sample: [![ligature-ff](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-ff.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+* Sample: [![ligature-ff](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-ff.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 
 ## ligatur-ss
 
@@ -182,7 +182,7 @@ These variables are available (**required**):
 * Base Letter: ss; ff; s; ſſ
 * Name (de): ss-Ligatur mit langem s
 * Name (en): ss-litagur with sharp s
-* Sample: [![ligatur-ss](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-ss.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+* Sample: [![ligatur-ss](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-ss.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 
 ## ligatur-fi
 
@@ -190,7 +190,7 @@ These variables are available (**required**):
 * Base Letter: fi; ﬁ
 * Name (de): fi-Ligatur
 * Name (en): fi-litagur
-* Sample: [![ligatur-fi](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-fi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/425459462/max/425459462_0882.jpg)
+* Sample: [![ligatur-fi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-fi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/425459462/max/425459462_0882.jpg)
 
 ## ligatur-si
 
@@ -198,7 +198,7 @@ These variables are available (**required**):
 * Base Letter: si; ſi
 * Name (de): si-Ligatur mit langem s
 * Name (en): si-litagur with sharp s
-* Sample: [![ligatur-si](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-si.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+* Sample: [![ligatur-si](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-si.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 
 ## ligatur-ssi
 
@@ -206,12 +206,12 @@ These variables are available (**required**):
 * Base Letter: ssi; ſſi
 * Name (de): ssi-Ligatur mit langem s
 * Name (en): ssi-litagur with sharp s
-* Sample: [![ligatur-ssi](https://github.com/UB-Mannheim/ubma-screenshots/blob/s-f-ligaturs/ocr-characters/ligatur-ssi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+* Sample: [![ligatur-ssi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-ssi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 ## superscripted-9
 
 * Recognition: ꝰ
 * Base Letters: 9; '
 * Name (de): Hochgestellte 9 als Vorläufer des Apostrophs
 * Name (en): Superscripted 9 as precedant of the apostrophe
-* Sample: [![superscripted-9](https://github.com/UB-Mannheim/ubma-screenshots/blob/ocr-characters/ocr-characters/superscripted-9.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/445481072/max/445481072_0024.jpg)
+* Sample: [![superscripted-9](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/superscripted-9.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/445481072/max/445481072_0024.jpg)
 * Notes (de): Steht für `os`, `us`, `is` oder `s` (Genitiv, Wortendung), vgl. https://en.wikipedia.org/wiki/Scribal_abbreviation#Marks_with_independent_meaning
