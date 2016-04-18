@@ -207,6 +207,7 @@ These variables are available (**required**):
 * Name (de): ssi-Ligatur mit langem s
 * Name (en): ssi-litagur with sharp s
 * Sample: [![ligatur-ssi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-ssi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
+
 ## superscripted-9
 
 * Recognition: ꝰ
