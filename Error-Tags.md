@@ -34,7 +34,7 @@ Multiple values are separated by semicolon `;`.
 ## initial
 * name (en): initial character
 * name (de): Initiale
-* comment: This most likely causes ![## wrong-image-section]
+* comment: This most likely causes [wrong-image-section](## wrong-image-section)
 * total: 10
 * frequency avg: 0,1
 * example: 
