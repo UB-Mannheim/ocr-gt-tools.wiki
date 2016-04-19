@@ -1,5 +1,8 @@
 # Table of special characters with samples
 
+**Developers** Install [this user script](https://greasyfork.org/en/scripts/18942-extract-special-characters) in Tampermonkey to validate, test and export the data on this page.
+
+
 Start every letter with a second-level heading (`##`)
 
 Use a unique, short description of the letter as the heading. Use only lowercase letters and hyphens, no spaces (this makes it easy to link).
