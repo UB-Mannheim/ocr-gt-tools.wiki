@@ -228,3 +228,24 @@ These variables are available (**required**):
 * Name (de): Alte lateinische et-Ligatur oder Kaufmanns-Und
 * Name (en): Old latin et-ligature or ampersand
 * Sample: ![et-sign](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign.png); ![et-sign-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign-2.png);![et](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et.png)
+
+## ligature-ae
+* Recognition æ
+* Base Letter: a; e; ae
+* Name (de): Kleine ae-Ligatur
+* Name (en): Lowercase ae-ligature
+* Sample: ![ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae.png); ![ligature-ae-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae-2.png)
+
+## ligature-oe
+* Recognition: œ
+* Base Letter: o; e; oe
+* Name (de): Kleine oe-Ligatur
+* Name (en): Lowercase oe-ligature
+* Sample: ![ligature-oe](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe.png); ![ligature-oe-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe-2.png)
+
+## ligature-ij
+* Recognition: ij
+* Base Letter: i; j; ij
+* Name (de): Kleine ij-Ligatur
+* Name (en): Lowercase ij-ligature
+* Sample: ![ligature-ij](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ij.png)
