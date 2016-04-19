@@ -1,6 +1,6 @@
 # Table of special characters with samples
 
-**Developers** Install [this user script](https://greasyfork.org/en/scripts/18942-extract-special-characters) in Tampermonkey to validate, test and export the data on this page.
+**Developers** Install [this user script](https://greasyfork.org/en/scripts/18942-extract-special-characters) in Tampermonkey (Chromium) or Greasemonkey (Firefox) to validate, test and export the data on this page. Install the script then return to this page. It will add a toolbar at the bottom.
 
 
 Start every letter with a second-level heading (`##`)
