@@ -162,7 +162,7 @@ These variables are available (**required**):
 * Recognition: Æ
 * Base Letter: AE; A; E
 * Name (de): Große AE-Ligatur
-* Name (en): Uppercae AE-ligature
+* Name (en): Uppercase AE-ligature
 * Sample: [![capital-ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/capital-ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/624/?cHash=f1b2b162b8c7fe2d4fe9b1a7981a4643)
 
 ## ligature-st
