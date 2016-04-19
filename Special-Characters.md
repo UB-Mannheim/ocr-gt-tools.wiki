@@ -241,7 +241,7 @@ These variables are available (**required**):
 * Base Letter: o; e; oe
 * Name (de): Kleine oe-Ligatur
 * Name (en): Lowercase oe-ligature
-* Sample: ![ligature-oe](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe.png); ![ligature-oe-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe-2.png)
+* Sample: ![ligature-oe](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe.png); [![ligature-oe-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/76/?cHash=6b64adf203a7f3962d23e246f54fa8cc)
 
 ## ligature-ij
 * Recognition: ij
