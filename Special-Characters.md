@@ -52,7 +52,7 @@ These variables are available (**required**):
 * Name (de): Kleines a betont mit Gravis
 * Name (en): Lowercase e stressed with grave
 * Sample: [![a-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
-* Shortcut (Windows): (<kbd>shift</kbd>+<kbd>´</kbd>)<kbd>a</kbd>
+* Shortcut (Windows): <kbd>shift+´</kbd><kbd>a</kbd>
 
 ## c-with-cedilla
 
@@ -61,7 +61,7 @@ These variables are available (**required**):
 * Name (de): Kleines a betont mit Cedille
 * Name (en): Lowercase e stressed with cedilla
 * Sample: [![c-with-cedilla](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/c-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
-* Shortcut (Windows): (<kbd>alt gr</kbd>+<kbd>´</kbd>)<kbd>c</kbd>
+* Shortcut (Windows): <kbd>Alt Gr+´</kbd><kbd>c</kbd>
 
 ## e-with-acute
 
@@ -97,7 +97,7 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Gravis
 * Name (en): Lowercase e stressed with grave
 * Sample: [![e-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
-* Shortcut (Windows): (<kbd>Shift</kbd>+<kbd>´</kbd>)<kbd>e</kbd>
+* Shortcut (Windows): <kbd>Shift+´</kbd><kbd>e</kbd>
 
 ## e-with-macron
 
