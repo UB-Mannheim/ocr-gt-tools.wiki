@@ -44,18 +44,21 @@ Multiple values are separated by semicolon `;`.
 * name (de): Teilweise oder vollständig ausgebleichte Buchstaben
 * total: 6
 * frequency avg: 0,1
+* example: 
 
 ## notes-within-line
 * name (en): Notes on page margin captured within a text line
 * name (de): Anmerkungen am Seitenrand mit Textzeile erfasst
 * total: 93
 * frequency avg: 1,2
+* example: 
 
 ## notes-separate
 * name (en): Notes on page margin captured as separate lines
 * name (de): Anmerkungen am Seitenrand als separate Zeilen erfasst
 * total: 95
 * frequency avg: 1,2
+* example: 
 
 ## letter-handling-unclear
 * name (en): Characters whose treatment is not yet clear
@@ -63,6 +66,7 @@ Multiple values are separated by semicolon `;`.
 * comment (de): Zum Beispiel q mit Akut, que-Ligatur
 * total: 17
 * frequency avg: 0,2
+* example: 
 
 ## line-incomplete
 * name (en): line not captured completely
@@ -71,6 +75,7 @@ Multiple values are separated by semicolon `;`.
 * comment (en): Line was captured correctly, but letters in the left or right of the line are missing
 * total: 33
 * frequency avg: 0,4
+* example: 
 
 ## line-incorrect
 * name (en): line not captured correctly
@@ -79,18 +84,21 @@ Multiple values are separated by semicolon `;`.
 * comment (de): Mehrere Zeilen im Bild erfasst; Zeile liegt schräg im Bild
 * total: 57
 * frequency avg: 0,7
+* example: 
 
 ## line-captured-twice
 * name (en): line partially or completely captured tice
 * name (de): Zeile teilweise oder vollständig doppelt erfasst
 * total: 33
 * frequency avg: 0,4
+* example: 
 
 ## text-greek
 * name (en): Greek text
 * name (de): Griechischer Text
 * total: 3
 * frequency avg: 0,0
+* example: 
 
 ## letter-unidentified
 * name (en): Letter not jet identified
@@ -98,15 +106,18 @@ Multiple values are separated by semicolon `;`.
 * comment (en): May be similar with [letter-handling-unclear](## letter-handling-unclear)
 * total: 12
 * frequency avg: 0,2
+* example: 
 
 ## letter-unreadable
 * name (en): letter not faded but still unreadable 
 * name (de): Buchstabe nicht ausgebleicht aber trotzdem unleserlich
 * total: 2
 * frequency: 0,0
+* example: 
 
 ## line-not-in-order
 * name (en): line  not captured in correct order
 * name (de): Zeile nicht in richtiger Reihenfolge erfasst
 * total: 4
 * frequency avg: 0,1
+* example: 
