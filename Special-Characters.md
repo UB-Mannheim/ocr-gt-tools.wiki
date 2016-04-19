@@ -225,6 +225,6 @@ These variables are available (**required**):
 ## ligature-et
 * Recognition: &
 * Base Letter: e; t
-* Name (de): Alte lateinische kleine et-Ligatur
-* Name (en): Old latin lowercase et-ligature
-* Sample: ![et-sign](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign.png)
+* Name (de): Alte lateinische et-Ligatur oder Kaufmanns-Und
+* Name (en): Old latin et-ligature or ampersand
+* Sample: ![et-sign](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign.png); ![et-sign-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign-2.png);![et](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et.png)
