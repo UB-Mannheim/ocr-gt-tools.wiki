@@ -221,3 +221,10 @@ These variables are available (**required**):
 * Name (en): Superscripted 9 as precedant of the apostrophe
 * Sample: [![superscripted-9](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/superscripted-9.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/445481072/max/445481072_0024.jpg)
 * Notes (de): Steht für `os`, `us`, `is` oder `s` (Genitiv, Wortendung), vgl. https://en.wikipedia.org/wiki/Scribal_abbreviation#Marks_with_independent_meaning
+
+## ligature-et
+* Recognition: &
+* Base Letter: e; t
+* Name (de): Alte lateinische kleine et-Ligatur
+* Name (en): Old latin lowercase et-Ligatur
+* Sample: ![et-sign](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign.png)
