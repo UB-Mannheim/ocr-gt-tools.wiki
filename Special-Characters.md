@@ -230,7 +230,7 @@ These variables are available (**required**):
 * Sample: [![et-sign](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/152/?cHash=2f0d3f5bc71aaf06437af38409e80d4d); ![et-sign-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign-2.png);[![et](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1303/66/?cHash=1075957cbe060e0ce750939e7700b7eb);[![ampersand](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ampersand.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/152/?cHash=2f0d3f5bc71aaf06437af38409e80d4d)
 
 ## ligature-ae
-* Recognition æ
+* Recognition: æ
 * Base Letter: a; e; ae
 * Name (de): Kleine ae-Ligatur
 * Name (en): Lowercase ae-ligature
