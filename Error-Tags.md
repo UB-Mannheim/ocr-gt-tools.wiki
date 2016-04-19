@@ -11,9 +11,9 @@ Every list item contains of a variable name (label) and one or more values, sepa
 Multiple values are separated by semicolon `;`.
 
 ## wrong-image-section
-name (en): Incorrectly captured image section which contains no straight line of text but empty spaces or page margins etc. 
-name (de): Falsch erfasste Bildausschnitte, die keine Textzeile enthalten, sondern leere Seitenbereiche oder Seitenränder usw.
-frequency:
+* name (en): Incorrectly captured image section which contains no straight line of text but empty spaces or page margins etc. 
+* name (de): Falsch erfasste Bildausschnitte, die keine Textzeile enthalten, sondern leere Seitenbereiche oder Seitenränder usw.
+* frequency:
 
 
 ## 
