@@ -14,6 +14,7 @@ Multiple values are separated by semicolon `;`.
 * name (en): Incorrectly captured image section which contains no straight line of text but empty spaces or page margins etc. 
 * name (de): Falsch erfasste Bildausschnitte, die keine Textzeile enthalten, sondern leere Seitenbereiche oder Seitenränder usw.
 * frequency:
+* example:
 
 
 ## 
