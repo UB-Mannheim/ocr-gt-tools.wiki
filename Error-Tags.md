@@ -22,21 +22,18 @@ These variables are available:
 * name (de): Falsch erfasste Bildausschnitte, die keine Textzeile enthalten, sondern leere Seitenbereiche oder Seitenränder usw.
 * total: 443
 * frequency_avg: 5,7
-* example: 
 
 ## text-blocked
 * name (en): Blocked text with visible blanks between the letters
 * name (de): Gesperrter Text mit sichtbaren Leerzeichen zwischen den Buchstaben
 * total: 51
 * frequency_avg: 0,7
-* example:
 
 ## text-italic
 * name (en): Line completely or in parts in italics
 * name (de): Zeile vollständig oder teilweise in kursiver Schrift
 * total: 156
 * frequency_avg: 2,0
-* example:
 
 ## initial
 * name (en): initial character
@@ -44,28 +41,24 @@ These variables are available:
 * comment (en): This most likely causes [wrong-image-section](## wrong-image-section)
 * total: 10
 * frequency_avg: 0,1
-* example: 
 
 ## letter-faded
 * name (en): Partially or completely faded letters
 * name (de): Teilweise oder vollständig ausgebleichte Buchstaben
 * total: 6
-* frequency_avg: 0,1
-* example: 
+* frequency_avg: 0,1 
 
 ## notes-within-line
 * name (en): Notes on page margin captured within a text line
 * name (de): Anmerkungen am Seitenrand mit Textzeile erfasst
 * total: 93
 * frequency_avg: 1,2
-* example: 
 
 ## notes-separate
 * name (en): Notes on page margin captured as separate lines
 * name (de): Anmerkungen am Seitenrand als separate Zeilen erfasst
 * total: 95
 * frequency_avg: 1,2
-* example: 
 
 ## letter-handling-unclear
 * name (en): Characters whose treatment is not yet clear
@@ -73,7 +66,6 @@ These variables are available:
 * comment (de): Zum Beispiel q mit Akut, que-Ligatur
 * total: 17
 * frequency_avg: 0,2
-* example: 
 
 ## line-incomplete
 * name (en): line not captured completely
@@ -82,7 +74,6 @@ These variables are available:
 * comment (en): Line was captured correctly, but letters in the left or right of the line are missing
 * total: 33
 * frequency_avg: 0,4
-* example: 
 
 ## line-incorrect
 * name (en): line not captured correctly
@@ -91,21 +82,18 @@ These variables are available:
 * comment (de): Mehrere Zeilen im Bild erfasst; Zeile liegt schräg im Bild
 * total: 57
 * frequency_avg: 0,7
-* example: 
 
 ## line-captured-twice
 * name (en): line partially or completely captured tice
 * name (de): Zeile teilweise oder vollständig doppelt erfasst
 * total: 33
 * frequency_avg: 0,4
-* example: 
 
 ## text-greek
 * name (en): Greek text
 * name (de): Griechischer Text
 * total: 3
 * frequency_avg: 0,0
-* example: 
 
 ## letter-unidentified
 * name (en): Letter not jet identified
@@ -113,18 +101,15 @@ These variables are available:
 * comment (en): May be similar with [letter-handling-unclear](## letter-handling-unclear)
 * total: 12
 * frequency_avg: 0,2
-* example: 
 
 ## letter-unreadable
 * name (en): letter not faded but still unreadable 
 * name (de): Buchstabe nicht ausgebleicht aber trotzdem unleserlich
 * total: 2
 * frequency_avg: 0,0
-* example: 
 
 ## line-not-in-order
 * name (en): line  not captured in correct order
 * name (de): Zeile nicht in richtiger Reihenfolge erfasst
 * total: 4
 * frequency_avg: 0,1
-* example: 
