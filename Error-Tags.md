@@ -13,8 +13,8 @@ Multiple values are separated by semicolon `;`.
 ## wrong-image-section
 * name (en): Incorrectly captured image section which contains no straight line of text but empty spaces or page margins etc. 
 * name (de): Falsch erfasste Bildausschnitte, die keine Textzeile enthalten, sondern leere Seitenbereiche oder Seitenränder usw.
-* frequency avg: 5,7
 * total: 443
+* frequency avg: 5,7
 * example: 
 
 ## text-blocked
@@ -34,8 +34,9 @@ Multiple values are separated by semicolon `;`.
 ## initial
 * name (en): initial character
 * name (de): Initiale
-* comment: This most likely causes [## wrong-image-section]
+* comment: This most likely causes ![## wrong-image-section]
 * total: 10
 * frequency avg: 0,1
+* example: 
 
 ## 
