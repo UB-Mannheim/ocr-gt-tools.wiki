@@ -137,6 +137,7 @@ These variables are available (**required**):
 * Sample: [![u-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (Windows): <kbd>^</kbd><kbd>u</kbd>
 
+<!--
 ## u-with-diaeresis
 
 * Recognition: ü
@@ -144,6 +145,7 @@ These variables are available (**required**):
 * Name (de): Kleines u betont mit Trema/Umlaut
 * Name (en): Lowercase u stressed with diaeresis
 * Sample: ![u-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-diaeresis.png)
+-->
 
 ## ligature-ct
 
