@@ -13,8 +13,29 @@ Multiple values are separated by semicolon `;`.
 ## wrong-image-section
 * name (en): Incorrectly captured image section which contains no straight line of text but empty spaces or page margins etc. 
 * name (de): Falsch erfasste Bildausschnitte, die keine Textzeile enthalten, sondern leere Seitenbereiche oder Seitenränder usw.
-* frequency:
+* frequency avg: 5,7
+* total: 443
+* example: 
+
+## text-blocked
+* name (en): Blocked text with visible blanks between the letters
+* name (de): Gesperrter Text mit sichtbaren Leerzeichen zwischen den Buchstaben
+* total: 51
+* frequency avg: 0,7
 * example:
 
+## text-italic
+* name (en): Line completely or in parts in italics
+* name (de): Zeile vollständig oder teilweise in kursiver Schrift
+* total: 156
+* frequency avg: 2,0
+* example:
+
+## initial
+* name (en): initial character
+* name (de): Initiale
+* comment: This most likely causes [## wrong-image-section]
+* total: 10
+* frequency avg: 0,1
 
 ## 
