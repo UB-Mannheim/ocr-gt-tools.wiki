@@ -249,3 +249,17 @@ These variables are available (**required**):
 * Name (de): Kleine ij-Ligatur
 * Name (en): Lowercase ij-ligature
 * Sample: [![ligature-ij](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ij.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/71/?cHash=03cf1f2adb4cf1a37e9a86f9f24547bf)
+
+## ligature-que
+* Recognition: que
+* base Letter: q, u, e, que
+* Name (de): Lateinische "-que"-Ligatur
+* Name (en): Latin "-que"-ligature
+* Sample: [![ligature-que](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/128/?cHash=7c23ded2575dbba798aac603336aa5fc);[![ligature-que-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/83/?cHash=23aaee411780453f9fae8b8b75796a9e)
+
+## section-mark
+* Recognition: §
+* base Letter: §, S, s
+* Name (de): Paragraphenzeichen
+* Name (en): Section mark
+* Sample: [![section-mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/section-mark.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/122/?cHash=6229215088a8797b004cf1c1a4e4c598);
