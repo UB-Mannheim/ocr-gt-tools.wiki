@@ -262,4 +262,4 @@ These variables are available (**required**):
 * base Letter: §, S, s
 * Name (de): Paragraphenzeichen
 * Name (en): Section mark
-* Sample: [![section-mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/section-mark.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/122/?cHash=6229215088a8797b004cf1c1a4e4c598);
+* Sample: [![section-mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/section-mark.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/122/?cHash=6229215088a8797b004cf1c1a4e4c598)
