@@ -248,4 +248,4 @@ These variables are available (**required**):
 * Base Letter: i; j; ij
 * Name (de): Kleine ij-Ligatur
 * Name (en): Lowercase ij-ligature
-* Sample: ![ligature-ij](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ij.png)
+* Sample: [![ligature-ij](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ij.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/71/?cHash=03cf1f2adb4cf1a37e9a86f9f24547bf)
