@@ -263,3 +263,10 @@ These variables are available (**required**):
 * Name (de): Paragraphenzeichen
 * Name (en): Section mark
 * Sample: [![section-mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/section-mark.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/122/?cHash=6229215088a8797b004cf1c1a4e4c598)
+
+## greek-zeta
+* Recognition: ζ
+* base Letter: z
+* Name (de): Kleines griechisches zeta
+* Name (en): Lowercase greek zeta
+* Sample: [![greek-zeta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-zeta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/294/?cHash=4e4a311d6ad8460a8e10ad98a81a9a2f)
