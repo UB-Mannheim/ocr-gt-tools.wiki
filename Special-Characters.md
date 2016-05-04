@@ -153,7 +153,7 @@ These variables are available (**required**):
 * Base Letter: ct; c; t
 * Name (de): ct-Ligatur
 * Name (en): ct-ligature
-* Sample: [![ligature-ct](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ct.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Sample: [![ligature-ct](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ct.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4);[![ligature-ct-3](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ct-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/294/?cHash=4e4a311d6ad8460a8e10ad98a81a9a2f)
 * Notes (de): Konsonantische Ligaturen werden grundsätzlich gespalten
 * Notes (en): Consonantal ligatures are principally to be split
 
