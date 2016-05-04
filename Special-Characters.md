@@ -259,7 +259,7 @@ These variables are available (**required**):
 
 ## section-mark
 * Recognition: §
-* Base Letter: §, S, s
+* Base Letter: §; S; s
 * Name (de): Paragraphenzeichen
 * Name (en): Section mark
 * Sample: [![section-mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/section-mark.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/122/?cHash=6229215088a8797b004cf1c1a4e4c598);[![section-mark-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/section-mark-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/294/?cHash=4e4a311d6ad8460a8e10ad98a81a9a2f)
