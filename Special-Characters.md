@@ -277,3 +277,10 @@ These variables are available (**required**):
 * Name (de): Kreuz
 * Name (en): Cross
 * Sample: [![cross](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/cross.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1625/155/?cHash=71168bd6d90662144c9be60d07da419f)
+
+## e-with-abbreviation
+* Recognition: ̃e
+* Base Letter: e
+* Name (de): Kleines e mit Kürzungsstrich
+* Name (en): Lowercase e with abbreviation
+* Sample: [![e-with-abbreviation](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-abbreviation.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1625/155/?cHash=71168bd6d90662144c9be60d07da419f)
