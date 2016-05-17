@@ -334,3 +334,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Pi
 * Name (en): Lowercase greek Pi
 * Sample: [![greek-lowercase-pi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-pi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
+
+## greek-rho
+* Recognition: ρ
+* Base Letter: r
+* Name (de): Kleines griechisches Rho
+* Name (en): Lowercase greek Rho
+* Sample: [![greek-lowercase-rho](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-rho.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
