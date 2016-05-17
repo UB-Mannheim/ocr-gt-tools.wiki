@@ -320,3 +320,11 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Alpha
 * Name (en): Lowercase greek Alphqa
 * Sample: [![greek-lowercase-alpha](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-alpha.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+
+## greek-beta
+* Recognition: β
+* Base Letter: a
+* Name (de): Kleines griechisches Beta
+* Name (en): Lowercase greek Beta
+* Sample: [![greek-lowercase-beta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-beta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+
