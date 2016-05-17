@@ -328,3 +328,9 @@ These variables are available (**required**):
 * Name (en): Lowercase greek Beta
 * Sample: [![greek-lowercase-beta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-beta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
 
+## greek-pi
+* Recognition: π
+* Base Letter: p
+* Name (de): Kleines griechisches Pi
+* Name (en): Lowercase greek Pi
+* Sample: [![greek-lowercase-pi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-pi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
