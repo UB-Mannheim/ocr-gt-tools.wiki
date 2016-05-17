@@ -290,4 +290,4 @@ These variables are available (**required**):
 * Base Letter: g
 * Name (de): Kleines griechisches Gamma
 * Name (en): Lowercase greek gamma
-* Sample: [![greek-gamma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-gamma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/335/?cHash=2bb96a8683652ce8137cb77fc37f2b89)
+* Sample: [![greek-lowercase-gamma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-gamma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/335/?cHash=2bb96a8683652ce8137cb77fc37f2b89)
