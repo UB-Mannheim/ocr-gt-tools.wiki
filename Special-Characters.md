@@ -355,3 +355,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches My
 * Name (en): Lowercase greek My
 * Sample: [![greek-lowercase-my](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-my.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/360/?cHash=06af3a1cdd48066303ebaa85735aad6c)
+
+## greek-ny
+* Recognition: ν
+* Base Letter: n
+* Name (de): Kleines griechisches Ny
+* Name (en): Lowercase greek Ny
+* Sample: [![greek-lowercase-ny](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-ny.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/360/?cHash=06af3a1cdd48066303ebaa85735aad6c)
