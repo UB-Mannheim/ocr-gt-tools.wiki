@@ -291,3 +291,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Gamma
 * Name (en): Lowercase greek gamma
 * Sample: [![greek-lowercase-gamma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-gamma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/335/?cHash=2bb96a8683652ce8137cb77fc37f2b89)
+
+## greek-chi
+* Recognition: χ
+* Base Letter: ch
+* Name (de): Kleines griechisches Chi
+* Name (en): Lowercase greek Chi
+* Sample: [![greek-lowercase-chi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-chi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
