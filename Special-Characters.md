@@ -294,7 +294,15 @@ These variables are available (**required**):
 
 ## greek-chi
 * Recognition: χ
-* Base Letter: ch
+* Base Letter: c, h
 * Name (de): Kleines griechisches Chi
 * Name (en): Lowercase greek Chi
 * Sample: [![greek-lowercase-chi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-chi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+
+
+## greek-psi
+* Recognition: ψ
+* Base Letter: p, s 
+* Name (de): Kleines griechisches Psi
+* Name (en): Lowercase greek Psi
+* Sample: [![greek-lowercase-psi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-psi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
