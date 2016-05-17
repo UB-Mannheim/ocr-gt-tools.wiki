@@ -113,3 +113,8 @@ These variables are available:
 * name (de): Zeile nicht in richtiger Reihenfolge erfasst
 * total: 4
 * frequency_avg: 0.1
+
+## dividing-line
+* name (en): Dividing line captured as line
+* name (de): Trennlinie als Zeile erfasst
+* total: 2
