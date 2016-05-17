@@ -341,3 +341,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Rho
 * Name (en): Lowercase greek Rho
 * Sample: [![greek-lowercase-rho](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-rho.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
+
+## greek-omikron
+* Recoginition: ο
+* Basse Letter: o
+* Name (de): Kleines griechisches Omikron
+* Name (en): Lowercase greek Omikron
+* Sample: [![greek-lowercase-omikron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-omikron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
