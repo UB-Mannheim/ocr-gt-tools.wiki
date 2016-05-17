@@ -286,7 +286,7 @@ These variables are available (**required**):
 * Sample: [![e-with-tilde](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-tilde.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1625/155/?cHash=71168bd6d90662144c9be60d07da419f)
 
 ## greek-gamma
-* Recoginition: γ
+* Recognition: γ
 * Base Letter: g
 * Name (de): Kleines griechisches Gamma
 * Name (en): Lowercase greek gamma
