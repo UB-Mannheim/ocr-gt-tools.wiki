@@ -306,3 +306,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Psi
 * Name (en): Lowercase greek Psi
 * Sample: [![greek-lowercase-psi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-psi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+
+## greek-omega
+* Recognition: ω
+* Base Letter: o 
+* Name (de): Kleines griechisches Omega
+* Name (en): Lowercase greek Omega
+* Sample: [![greek-lowercase-omega](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-omega.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
