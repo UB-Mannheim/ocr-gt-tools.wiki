@@ -369,3 +369,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Xi
 * Name (en): Lowercase greek Xi
 * Sample: [![greek-lowercase-xi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-xi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/360/?cHash=06af3a1cdd48066303ebaa85735aad6c)
+
+##greek-eta
+* Recognition: η
+* Base Letter: e
+* Name (de): Kleines griechisches Eta
+* Name (en): Lowercase greek Eta
+* Sample: [![greek-lowercase-eta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-eta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
