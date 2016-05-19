@@ -425,3 +425,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Ypsilon
 * Name (en): Lowercase greek Ypsilon
 * Sample: [![greek-lowercase-ypsilon](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-ypsilon.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
+
+## greek-phi
+* Recognition: φ
+* Base Letter: p, h, f
+* Name (de): Kleines griechisches Phi
+* Name (en): Lowercase greek Phi
+* Sample: [![greek-lowercase-phi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-phi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
