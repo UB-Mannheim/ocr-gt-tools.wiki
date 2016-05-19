@@ -404,3 +404,10 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Lambda
 * Name (en): Lowercase greek Lambda
 * Sample: [![greek-lowercase-lambda](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-lambda.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+
+## greek-sigma
+* Recognition: σ
+* Base Letter: s, z
+* Name (de): Kleines griechisches Sigma
+* Name (en): Lowercase greek Sigma
+* Sample: [![greek-lowercase-sigma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-sigma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
