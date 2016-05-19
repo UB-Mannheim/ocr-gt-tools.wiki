@@ -390,3 +390,17 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Iota
 * Name (en): Lowercase greek Iota
 * Sample: [![greek-lowercase-iota](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-iota.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+
+## greek-kappa
+* Recognition: ϰ
+* Base Letter: k
+* Name (de): Kleines griechisches Kappa
+* Name (en): Lowercase greek Kappa
+* Sample: [![greek-lowercase-kappa](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-kappa.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+
+## greek-lambda
+* Recognition: λ
+* Base Letter: l
+* Name (de): Kleines griechisches Lambda
+* Name (en): Lowercase greek Lambda
+* Sample: [![greek-lowercase-lambda](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-lambda.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
