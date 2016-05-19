@@ -412,10 +412,16 @@ These variables are available (**required**):
 * Name (en): Lowercase greek Sigma
 * Sample: [![greek-lowercase-sigma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-sigma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
 
-
 ## greek-tau
 * Recognition: τ
 * Base Letter: t
 * Name (de): Kleines griechisches Tau
 * Name (en): Lowercase greek Tau
 * Sample: [![greek-lowercase-tau](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-tau.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
+
+## greek-ypsilon
+* Recognition: υ
+* Base Letter: i, u, v, f
+* Name (de): Kleines griechisches Ypsilon
+* Name (en): Lowercase greek Ypsilon
+* Sample: [![greek-lowercase-ypsilon](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-ypsilon.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
