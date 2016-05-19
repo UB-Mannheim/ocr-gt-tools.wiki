@@ -377,11 +377,16 @@ These variables are available (**required**):
 * Name (en): Lowercase greek Eta
 * Sample: [![greek-lowercase-eta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-eta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
 
-##greek-theta
+## greek-theta
 * Recognition: ϑ
 * Base Letter: t, h
 * Name (de): Kleines griechisches Theta
 * Name (en): Lowercase greek Theta
 * Sample: [![greek-lowercase-theta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-theta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
 
-
+## greek-iota
+* Recognition: ι
+* Base Letter: i
+* Name (de): Kleines griechisches Iota
+* Name (en): Lowercase greek Iota
+* Sample: [![greek-lowercase-iota](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-iota.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
