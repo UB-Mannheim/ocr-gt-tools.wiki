@@ -268,7 +268,7 @@ These variables are available (**required**):
 
 ## ligature-que
 * Recognition: que
-* Base Letter: q; u; e; que
+* Base Letter: q; u; e; que; B
 * Name (de): Lateinische "-que"-Ligatur
 * Name (en): Latin "-que"-ligature
 * Sample: [![ligature-que](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/128/?cHash=7c23ded2575dbba798aac603336aa5fc);[![ligature-que-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/83/?cHash=23aaee411780453f9fae8b8b75796a9e)
