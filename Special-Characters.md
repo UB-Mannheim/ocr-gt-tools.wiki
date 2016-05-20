@@ -268,7 +268,7 @@ These variables are available (**required**):
 
 ## ligature-que
 * Recognition: que
-* Base Letter: q, u, e, que
+* Base Letter: q; u; e; que
 * Name (de): Lateinische "-que"-Ligatur
 * Name (en): Latin "-que"-ligature
 * Sample: [![ligature-que](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/128/?cHash=7c23ded2575dbba798aac603336aa5fc);[![ligature-que-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/83/?cHash=23aaee411780453f9fae8b8b75796a9e)
@@ -289,7 +289,7 @@ These variables are available (**required**):
 
 ## cross
 * Recognition: †
-* Base Letter: +, t
+* Base Letter: +; t
 * Name (de): Kreuz
 * Name (en): Cross
 * Sample: [![cross](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/cross.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1625/155/?cHash=71168bd6d90662144c9be60d07da419f)
@@ -303,7 +303,7 @@ These variables are available (**required**):
 
 ## greek-chi
 * Recognition: χ
-* Base Letter: c, h
+* Base Letter: c; h
 * Name (de): Kleines griechisches Chi
 * Name (en): Lowercase greek Chi
 * Sample: [![greek-lowercase-chi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-chi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
@@ -311,7 +311,7 @@ These variables are available (**required**):
 
 ## greek-psi
 * Recognition: ψ
-* Base Letter: p, s 
+* Base Letter: p; s 
 * Name (de): Kleines griechisches Psi
 * Name (en): Lowercase greek Psi
 * Sample: [![greek-lowercase-psi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-psi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
@@ -388,7 +388,7 @@ These variables are available (**required**):
 
 ## greek-theta
 * Recognition: ϑ
-* Base Letter: t, h
+* Base Letter: t; h
 * Name (de): Kleines griechisches Theta
 * Name (en): Lowercase greek Theta
 * Sample: [![greek-lowercase-theta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-theta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
@@ -416,7 +416,7 @@ These variables are available (**required**):
 
 ## greek-sigma
 * Recognition: σ
-* Base Letter: s, z
+* Base Letter: s; z
 * Name (de): Kleines griechisches Sigma
 * Name (en): Lowercase greek Sigma
 * Sample: [![greek-lowercase-sigma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-sigma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
@@ -430,14 +430,14 @@ These variables are available (**required**):
 
 ## greek-ypsilon
 * Recognition: υ
-* Base Letter: i, u, v, f
+* Base Letter: i; u; v; f
 * Name (de): Kleines griechisches Ypsilon
 * Name (en): Lowercase greek Ypsilon
 * Sample: [![greek-lowercase-ypsilon](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-ypsilon.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
 
 ## greek-phi
 * Recognition: φ
-* Base Letter: p, h, f
+* Base Letter: p; h; f
 * Name (de): Kleines griechisches Phi
 * Name (en): Lowercase greek Phi
 * Sample: [![greek-lowercase-phi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-phi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
