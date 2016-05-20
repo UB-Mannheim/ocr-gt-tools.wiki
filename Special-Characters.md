@@ -112,6 +112,22 @@ These variables are available (**required**):
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>7</kbd><kbd>5</kbd>
 * Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>1</kbd><kbd>3</kbd>
 
+## o-with-macron
+
+* Recognition: ō
+* Base Letter: o
+* Name (de): Kleines o betont mit Makron
+* Name (en): Lowercase o stressed with macron
+* Sample: [![o-with-macron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/16/)
+
+## u-with-macron
+
+* Recognition: ū
+* Base Letter: u
+* Name (de): Kleines u betont mit Makron
+* Name (en): Lowercase u stressed with macron
+* Sample: [![u-with-macron-2](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-macron-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/16/);[![u-with-macron](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
+
 ## i-with-diaeresis
 
 * Recognition: ï
