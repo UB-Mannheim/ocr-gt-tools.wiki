@@ -118,7 +118,7 @@ These variables are available (**required**):
 * Base Letter: o
 * Name (de): Kleines o betont mit Makron
 * Name (en): Lowercase o stressed with macron
-* Sample: [![o-with-macron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/16/)
+* Sample: [![o-with-macron](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/); [![o-with-macron-2](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-macron-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/16/)
 
 ## u-with-macron
 
