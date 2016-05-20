@@ -278,13 +278,6 @@ These variables are available (**required**):
 * Name (en): Cross
 * Sample: [![cross](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/cross.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1625/155/?cHash=71168bd6d90662144c9be60d07da419f)
 
-## e-with-tilde
-* Recognition: ̃e
-* Base Letter: e
-* Name (de): Kleines e mit Tilde
-* Name (en): Lowercase e with tilde
-* Sample: [![e-with-tilde](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-tilde.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1625/155/?cHash=71168bd6d90662144c9be60d07da419f)
-
 ## greek-gamma
 * Recognition: γ
 * Base Letter: g
