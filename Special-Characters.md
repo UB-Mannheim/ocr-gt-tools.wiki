@@ -271,7 +271,7 @@ These variables are available (**required**):
 * Name (en): Lowercase greek zeta
 * Sample: [![greek-lowercase-zeta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-zeta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/294/?cHash=4e4a311d6ad8460a8e10ad98a81a9a2f)
 
-## Cross
+## cross
 * Recognition: †
 * Base Letter: +, t
 * Name (de): Kreuz
