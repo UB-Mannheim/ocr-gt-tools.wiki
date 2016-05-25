@@ -47,6 +47,7 @@ These variables are available (**required**):
 * Name (en): Lowercase a stressed with circumflex
 * Sample: [![a-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
 * Shortcut (Windows): <kbd>^</kbd><kbd>a</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>2</kbd><kbd>6</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>2</kbd>
 
 ## a-with-grave
 
@@ -56,6 +57,8 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with grave
 * Sample: [![a-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): <kbd>shift+´</kbd><kbd>a</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>2</kbd><kbd>4</kbd>
+* Shortcut (Linux):  <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>0</kbd>
+
 
 ## c-with-cedilla
 
@@ -65,6 +68,7 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with cedilla
 * Sample: [![c-with-cedilla](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/c-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): <kbd>Alt Gr+´</kbd><kbd>c</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>1</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>7</kbd>
 
 ## e-with-acute
 
