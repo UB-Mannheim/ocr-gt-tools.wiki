@@ -328,6 +328,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Gamma
 * Name (en): Lowercase greek gamma
 * Sample: [![greek-lowercase-gamma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-gamma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/335/?cHash=2bb96a8683652ce8137cb77fc37f2b89)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>3</kbd>
 
 ## greek-chi
 * Recognition: χ
@@ -335,7 +336,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Chi
 * Name (en): Lowercase greek Chi
 * Sample: [![greek-lowercase-chi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-chi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
-
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>7</kbd>
 
 ## greek-psi
 * Recognition: ψ
@@ -343,6 +344,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Psi
 * Name (en): Lowercase greek Psi
 * Sample: [![greek-lowercase-psi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-psi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>8</kbd>
 
 ## greek-omega
 * Recognition: ω
@@ -350,6 +352,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Omega
 * Name (en): Lowercase greek Omega
 * Sample: [![greek-lowercase-omega](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-omega.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>9</kbd>
 
 ## greek-alpha
 * Recognition: α
@@ -357,6 +360,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Alpha
 * Name (en): Lowercase greek Alphqa
 * Sample: [![greek-lowercase-alpha](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-alpha.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>1</kbd>
 
 ## greek-beta
 * Recognition: β
@@ -364,6 +368,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Beta
 * Name (en): Lowercase greek Beta
 * Sample: [![greek-lowercase-beta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-beta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/340/?cHash=059407fe3144240b064a5624a7f821f2)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>2</kbd>
 
 ## greek-pi
 * Recognition: π
@@ -371,6 +376,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Pi
 * Name (en): Lowercase greek Pi
 * Sample: [![greek-lowercase-pi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-pi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>0</kbd>
 
 ## greek-rho
 * Recognition: ρ
@@ -378,6 +384,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Rho
 * Name (en): Lowercase greek Rho
 * Sample: [![greek-lowercase-rho](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-rho.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>1</kbd>
 
 ## greek-omikron
 * Recognition: ο
@@ -385,6 +392,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Omikron
 * Name (en): Lowercase greek Omikron
 * Sample: [![greek-lowercase-omikron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-omikron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/351/?cHash=2165baac11435a1fdb9a77c88155cd21)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>F</kbd>
 
 ## greek-my
 * Recognition: μ
@@ -392,6 +400,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches My
 * Name (en): Lowercase greek My
 * Sample: [![greek-lowercase-my](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-my.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/360/?cHash=06af3a1cdd48066303ebaa85735aad6c)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>C</kbd>
 
 ## greek-ny
 * Recognition: ν
@@ -399,6 +408,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Ny
 * Name (en): Lowercase greek Ny
 * Sample: [![greek-lowercase-ny](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-ny.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/360/?cHash=06af3a1cdd48066303ebaa85735aad6c)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>D</kbd>
 
 ## greek-xi
 * Recognition: ξ
@@ -406,6 +416,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Xi
 * Name (en): Lowercase greek Xi
 * Sample: [![greek-lowercase-xi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-xi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/360/?cHash=06af3a1cdd48066303ebaa85735aad6c)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>E</kbd>
 
 ## greek-eta
 * Recognition: η
@@ -413,6 +424,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Eta
 * Name (en): Lowercase greek Eta
 * Sample: [![greek-lowercase-eta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-eta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>7</kbd>
 
 ## greek-theta
 * Recognition: ϑ
@@ -420,6 +432,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Theta
 * Name (en): Lowercase greek Theta
 * Sample: [![greek-lowercase-theta](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-theta.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>8</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>D</kbd><kbd>1</kbd>
 
 ## greek-iota
 * Recognition: ι
@@ -427,6 +440,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Iota
 * Name (en): Lowercase greek Iota
 * Sample: [![greek-lowercase-iota](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-iota.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>9</kbd>
 
 ## greek-kappa
 * Recognition: ϰ
@@ -434,6 +448,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Kappa
 * Name (en): Lowercase greek Kappa
 * Sample: [![greek-lowercase-kappa](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-kappa.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>A</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>F</kbd><kbd>0</kbd>
 
 ## greek-lambda
 * Recognition: λ
@@ -441,6 +456,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Lambda
 * Name (en): Lowercase greek Lambda
 * Sample: [![greek-lowercase-lambda](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-lambda.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/683/?cHash=abd95e6293985af4991be974424638bd)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>B</kbd><kbd>B</kbd>
 
 ## greek-sigma
 * Recognition: σ
@@ -448,6 +464,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Sigma
 * Name (en): Lowercase greek Sigma
 * Sample: [![greek-lowercase-sigma](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-sigma.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>3</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>2</kbd>
 
 ## greek-tau
 * Recognition: τ
@@ -455,6 +472,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Tau
 * Name (en): Lowercase greek Tau
 * Sample: [![greek-lowercase-tau](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-tau.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>4</kbd>
 
 ## greek-ypsilon
 * Recognition: υ
@@ -462,6 +480,7 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Ypsilon
 * Name (en): Lowercase greek Ypsilon
 * Sample: [![greek-lowercase-ypsilon](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-ypsilon.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>5</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>D</kbd><kbd>2</kbd>
 
 ## greek-phi
 * Recognition: φ
@@ -469,3 +488,4 @@ These variables are available (**required**):
 * Name (de): Kleines griechisches Phi
 * Name (en): Lowercase greek Phi
 * Sample: [![greek-lowercase-phi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-phi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
+*Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>6</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>D</kbd><kbd>5</kbd>
