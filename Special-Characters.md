@@ -45,7 +45,7 @@ These variables are available (**required**):
 * Base Letter: a
 * Name (de): Kleines a betont mit Circumflex
 * Name (en): Lowercase a stressed with circumflex
-* Alt-Code: <kbd>Alt</kbd>+<kbd>0226</kbd>
+* Alt-Code: <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>2</kbd><kbd>6</kbd>
 * Sample: [![a-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
 * Shortcut (Windows): <kbd>^</kbd><kbd>a</kbd>
 
