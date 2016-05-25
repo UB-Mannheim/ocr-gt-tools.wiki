@@ -46,7 +46,7 @@ These variables are available (**required**):
 * Name (de): Kleines a betont mit Circumflex
 * Name (en): Lowercase a stressed with circumflex
 * Sample: [![a-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/78/?cHash=40d55215d5107cab56fbd33245164847)
-* Shortcut (Windows): <kbd>^</kbd><kbd>a</kbd>, <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>2</kbd><kbd>6</kbd>
+* Shortcut (Windows): <kbd>^</kbd><kbd>a</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>2</kbd><kbd>6</kbd>
 
 ## a-with-grave
 
@@ -55,7 +55,7 @@ These variables are available (**required**):
 * Name (de): Kleines a betont mit Gravis
 * Name (en): Lowercase e stressed with grave
 * Sample: [![a-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/a-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
-* Shortcut (Windows): <kbd>shift+´</kbd><kbd>a</kbd>
+* Shortcut (Windows): <kbd>shift+´</kbd><kbd>a</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>2</kbd><kbd>4</kbd>
 
 ## c-with-cedilla
 
@@ -64,7 +64,7 @@ These variables are available (**required**):
 * Name (de): Kleines a betont mit Cedille
 * Name (en): Lowercase e stressed with cedilla
 * Sample: [![c-with-cedilla](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/c-with-cedilla.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
-* Shortcut (Windows): <kbd>Alt Gr+´</kbd><kbd>c</kbd>
+* Shortcut (Windows): <kbd>Alt Gr+´</kbd><kbd>c</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>1</kbd>
 
 ## e-with-acute
 
@@ -73,7 +73,7 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Akut
 * Name (en): Lowercase e stressed with acute
 * Sample: [![e-with-acute](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-acute.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
-* Shortcut (Windows): <kbd>´</kbd><kbd>e</kbd>
+* Shortcut (Windows): <kbd>´</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>3</kbd>
 
 ## e-with-circumflex
 
@@ -82,7 +82,7 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Circumflex
 * Name (en): Lowercase e stressed with circumflex
 * Sample: [![e-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
-* Shortcut (Windows): <kbd>^</kbd><kbd>e</kbd>
+* Shortcut (Windows): <kbd>^</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd>
 * Shortcut (Linux): <kbd>^</kbd><kbd>e</kbd>
 
 ## e-with-diaeresis
@@ -92,6 +92,7 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Trema/Umlaut
 * Name (en): Lowercase e stressed with diaeresis
 * Sample: [![e-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>5</kbd>
 
 ## e-with-grave
 
@@ -100,7 +101,7 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Gravis
 * Name (en): Lowercase e stressed with grave
 * Sample: [![e-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
-* Shortcut (Windows): <kbd>Shift+´</kbd><kbd>e</kbd>
+* Shortcut (Windows): <kbd>Shift+´</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>2</kbd>
 
 ## e-with-macron
 
@@ -109,8 +110,8 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Makron
 * Name (en): Lowercase e stressed with macron
 * Sample: [![e-with-macron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
-* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>7</kbd><kbd>5</kbd>
-* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>1</kbd><kbd>3</kbd>
+* Shortcut (Windows): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>1</kbd><kbd>3</kbd>
+* Shortcut (Linux): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>7</kbd><kbd>5</kbd>
 
 ## o-with-macron
 
@@ -119,6 +120,8 @@ These variables are available (**required**):
 * Name (de): Kleines o betont mit Makron
 * Name (en): Lowercase o stressed with macron
 * Sample: [![o-with-macron](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/); [![o-with-macron-2](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-macron-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/16/)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>3</kbd><kbd>3</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>D</kbd><kbd>4</kbd>
 
 ## u-with-macron
 
