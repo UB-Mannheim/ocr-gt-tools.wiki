@@ -271,6 +271,8 @@ These variables are available (**required**):
 * Name (de): Kleine ae-Ligatur
 * Name (en): Lowercase ae-ligature
 * Sample: [![ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/62/?cHash=81766a0e68169fc319c9604ff782f57c); [![ligature-ae-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/71/?cHash=03cf1f2adb4cf1a37e9a86f9f24547bf); [![ligature-ae-3](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae-3.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1290/24/?cHash=c74ceb872ebb117e5b802cb252b94c73)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>0</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>E</kbd><kbd>6</kbd>
 
 ## ligature-oe
 * Recognition: œ
@@ -278,6 +280,8 @@ These variables are available (**required**):
 * Name (de): Kleine oe-Ligatur
 * Name (en): Lowercase oe-ligature
 * Sample: [![ligature-oe](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1290/658/?cHash=5c425b86dd4c7f8d3dd3530ed9e417c4); [![ligature-oe-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/76/?cHash=6b64adf203a7f3962d23e246f54fa8cc)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>5</kbd><kbd>6</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>5</kbd><kbd>3</kbd>
 
 ## ligature-ij
 * Recognition: ij
