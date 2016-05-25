@@ -78,6 +78,7 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with acute
 * Sample: [![e-with-acute](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-acute.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): <kbd>´</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>3</kbd>
+* Shortcut (Linux):  <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>9</kbd>
 
 ## e-with-circumflex
 
@@ -87,7 +88,7 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with circumflex
 * Sample: [![e-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/12/?cHash=9f62350f51944ebbfc4498e6f8736d72)
 * Shortcut (Windows): <kbd>^</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd>
-* Shortcut (Linux): <kbd>^</kbd><kbd>e</kbd>
+* Shortcut (Linux): <kbd>^</kbd><kbd>e</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>a</kbd>
 
 ## e-with-diaeresis
 
@@ -97,6 +98,7 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with diaeresis
 * Sample: [![e-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>5</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>b</kbd>
 
 ## e-with-grave
 
@@ -106,6 +108,7 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with grave
 * Sample: [![e-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
 * Shortcut (Windows): <kbd>Shift+´</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>2</kbd>
+*Shortcut (Linux): <kbd>Shift+´</kbd><kbd>e</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>8</kbd>
 
 ## e-with-macron
 
