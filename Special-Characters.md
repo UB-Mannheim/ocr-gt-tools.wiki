@@ -199,7 +199,7 @@ These variables are available (**required**):
 * Name (en): Uppercase AE-ligature
 * Sample: [![capital-ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/capital-ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/624/?cHash=f1b2b162b8c7fe2d4fe9b1a7981a4643)
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>9</kbd><kbd>8</kbd>
-* Shortcut (Linux): <kbd>Alt Gr</kbd>+<kbd>a</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>C</kbd><kbd>6</kbd>
+* Shortcut (Linux): <kbd>Alt Gr</kbd>+<kbd>Shift</kbd><kbd>a</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>C</kbd><kbd>6</kbd>
 
 ## ligature-st
 
