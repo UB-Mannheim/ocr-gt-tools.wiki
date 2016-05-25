@@ -108,7 +108,7 @@ These variables are available (**required**):
 * Name (en): Lowercase e stressed with grave
 * Sample: [![e-with-grave](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4); [![e-with-grave-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-grave-2.jpg)](http://digi.bib.uni-mannheim.de/fileadmin/digi/417576986/max/417576986_0012.jpg)
 * Shortcut (Windows): <kbd>Shift+´</kbd><kbd>e</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>2</kbd>
-*Shortcut (Linux): <kbd>Shift+´</kbd><kbd>e</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>8</kbd>
+* Shortcut (Linux): <kbd>Shift+´</kbd><kbd>e</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>e</kbd><kbd>8</kbd>
 
 ## e-with-macron
 
@@ -117,8 +117,8 @@ These variables are available (**required**):
 * Name (de): Kleines e betont mit Makron
 * Name (en): Lowercase e stressed with macron
 * Sample: [![e-with-macron](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/e-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
-* Shortcut (Windows): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>1</kbd><kbd>3</kbd>
-* Shortcut (Linux): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>7</kbd><kbd>5</kbd>
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>7</kbd><kbd>5</kbd> 
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>1</kbd><kbd>3</kbd>
 
 ## o-with-macron
 
@@ -137,6 +137,8 @@ These variables are available (**required**):
 * Name (de): Kleines u betont mit Makron
 * Name (en): Lowercase u stressed with macron
 * Sample: [![u-with-macron-2](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-macron-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/16/);[![u-with-macron](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-macron.png)](http://digi.bib.uni-mannheim.de/seitenansicht_sammlung//dlf/1327/11/)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>6</kbd><kbd>3</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>6</kbd><kbd>B</kbd>
 
 ## i-with-diaeresis
 
@@ -145,6 +147,8 @@ These variables are available (**required**):
 * Name (de): Kleines i betont mit Trema/Umlaut
 * Name (en): Lowercase i stressed with diaeresis
 * Sample: [![i-with-diaeresis](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/i-with-diaeresis.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>9</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>E</kbd><kbd>F</kbd>
 
 ## o-with-circumflex
 
@@ -153,6 +157,8 @@ These variables are available (**required**):
 * Name (de): Kleines o betont mit Circumflex
 * Name (en): Lowercase i stressed with circumflex
 * Sample: [![o-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/o-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/206/?cHash=0417755c966804a219f6e1ff433ed811)
+* Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>4</kbd><kbd>4</kbd>
+* Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>F</kbd><kbd>4</kbd>
 
 ## u-with-circumflex
 
@@ -161,7 +167,9 @@ These variables are available (**required**):
 * Name (de): Kleines u betont mit Circumflex
 * Name (en): Lowercase u stressed with circumflex
 * Sample: [![u-with-circumflex](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/u-with-circumflex.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4)
-* Shortcut (Windows): <kbd>^</kbd><kbd>u</kbd>
+* Shortcut (Windows): <kbd>^</kbd><kbd>u</kbd>; <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>5</kbd><kbd>1</kbd>
+* Shortcut (Windows): <kbd>^</kbd><kbd>u</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>F</kbd><kbd>B</kbd>
+
 
 <!--
 ## u-with-diaeresis
