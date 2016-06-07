@@ -118,3 +118,7 @@ These variables are available:
 * name (en): Dividing line captured as line
 * name (de): Trennlinie als Zeile erfasst
 * total: 2
+
+## u-v-problem
+* name (en): Missing differentation between u and v
+* name (de): Fehlende Unterscheidung zwischen u und v
