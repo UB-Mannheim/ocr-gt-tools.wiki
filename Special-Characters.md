@@ -498,3 +498,10 @@ These variables are available (**required**):
 * Name (de): Pfennig
 * Name (en): penny
 * Sample: https://github.com/kotthoffchris/ubma-screenshots/blob/master/ocr-characters/pfennig.png
+
+## mark
+* Recognition: ℳ
+* Base Letter: M
+* Name (de): Mark
+* Name (en): mark
+* Sample: https://github.com/kotthoffchris/ubma-screenshots/blob/master/ocr-characters/mark.png
