@@ -489,3 +489,12 @@ These variables are available (**required**):
 * Name (en): Lowercase greek Phi
 * Sample: [![greek-lowercase-phi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/greek-lowercase-phi.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/729/?cHash=61d627d0a0b76a635a2c795f04f20f0f)
 * Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>C</kbd><kbd>6</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>3</kbd><kbd>D</kbd><kbd>5</kbd>
+
+### Currency
+
+## pfennig
+* Recognition: ₰
+* Base Letter: pf
+* Name (de): Pfennig
+* Name (en): penny
+* Sample: https://github.com/kotthoffchris/ubma-screenshots/blob/master/ocr-characters/pfennig.png
