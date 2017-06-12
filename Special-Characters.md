@@ -497,10 +497,10 @@ These variables are available (**required**):
 * Base Letter: pf
 * Name (de): Pfennig
 * Name (en): penny
-* Sample: [![pfennig](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/pfennig.png)]
+* Sample: [![pfennig](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/pfennig.png)] (http://digi.bib.uni-mannheim.de/af_seitenansicht_sammlung/?id=44&tx_dlf%5Bid%5D=2905&tx_dlf%5Bpage%5D=351)
 ## mark
 * Recognition: ℳ
 * Base Letter: M
 * Name (de): Mark
 * Name (en): mark
-* Sample: [![mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/mark.png)]
+* Sample: [![mark](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/mark.png)] (http://digi.bib.uni-mannheim.de/af_seitenansicht_sammlung/?id=44&tx_dlf%5Bid%5D=2906&tx_dlf%5Bpage%5D=70)
