@@ -186,7 +186,7 @@ These variables are available (**required**):
 * Recognition: ct
 * Base Letter: ct; c; t
 * Name (de): ct-Ligatur
-* Name (en): ct-ligature
+* Name (en): ct ligature
 * Sample: [![ligature-ct](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ct.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1177/15/?cHash=30149126ee3a713675f604b9d1db6ba4);[![ligature-ct-3](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ct-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1293/294/?cHash=4e4a311d6ad8460a8e10ad98a81a9a2f)
 * Notes (de): Konsonantische Ligaturen werden grundsätzlich gespalten
 * Notes (en): Consonantal ligatures are principally to be split
@@ -196,7 +196,7 @@ These variables are available (**required**):
 * Recognition: Æ
 * Base Letter: AE; A; E
 * Name (de): Große AE-Ligatur
-* Name (en): Uppercase AE-ligature
+* Name (en): Uppercase AE ligature
 * Sample: [![capital-ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/capital-ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/624/?cHash=f1b2b162b8c7fe2d4fe9b1a7981a4643)
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>9</kbd><kbd>8</kbd>
 * Shortcut (Linux): <kbd>Alt Gr</kbd>+<kbd>Shift</kbd><kbd>a</kbd>; <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>C</kbd><kbd>6</kbd>
@@ -206,7 +206,7 @@ These variables are available (**required**):
 * Recognition: st
 * Base Letter: st; s; t
 * Name (de): st-ligatur mit scharfem S
-* Name (en): st-ligature with sharp s
+* Name (en): st ligature with sharp s
 * Sample: [![ligature-st](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
 
 ## ligature-ff
@@ -222,7 +222,7 @@ These variables are available (**required**):
 * Recognition: ss
 * Base Letter: ss; ff; s; ſſ
 * Name (de): ss-Ligatur mit langem s
-* Name (en): ss-litagur with sharp s
+* Name (en): ss ligature with sharp s
 * Sample: [![ligatur-ss](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-ss.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 
 ## ligatur-fi
@@ -230,15 +230,23 @@ These variables are available (**required**):
 * Recognition: fi
 * Base Letter: fi; ﬁ
 * Name (de): fi-Ligatur
-* Name (en): fi-litagur
+* Name (en): fi ligature
 * Sample: [![ligatur-fi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-fi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/425459462/max/425459462_0882.jpg)
+
+## ligature-fl
+
+* Recognition: fl
+* Base Letter: fl; ﬂ
+* Name (de): fl-Ligatur
+* Name (en): fl ligature
+* Sample: [![ligature-fl](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-fl.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/425459462/max/425459462_0882.jpg)
 
 ## ligatur-si
 
 * Recognition: si
 * Base Letter: si; ſi
 * Name (de): si-Ligatur mit langem s
-* Name (en): si-litagur with sharp s
+* Name (en): si ligature with sharp s
 * Sample: [![ligatur-si](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-si.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 
 ## ligatur-ssi
@@ -246,7 +254,7 @@ These variables are available (**required**):
 * Recognition: ssi
 * Base Letter: ssi; ſſi
 * Name (de): ssi-Ligatur mit langem s
-* Name (en): ssi-litagur with sharp s
+* Name (en): ssi ligature with sharp s
 * Sample: [![ligatur-ssi](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligatur-ssi.png)](http://digi.bib.uni-mannheim.de/fileadmin/digi/434664219/max/434664219_0042.jpg)
 
 ## superscripted-9
@@ -262,14 +270,14 @@ These variables are available (**required**):
 * Recognition: &
 * Base Letter: e; t; &
 * Name (de): Alte lateinische et-Ligatur oder Kaufmanns-Und
-* Name (en): Old latin et-ligature or ampersand
+* Name (en): Old latin et ligature or ampersand
 * Sample: [![et-sign](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/152/?cHash=2f0d3f5bc71aaf06437af38409e80d4d); [![et-sign-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et-sign-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/128/?cHash=7c23ded2575dbba798aac603336aa5fc);[![et](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/et.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1303/66/?cHash=1075957cbe060e0ce750939e7700b7eb);[![ampersand](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ampersand.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1286/152/?cHash=2f0d3f5bc71aaf06437af38409e80d4d)
 
 ## ligature-ae
 * Recognition: æ
 * Base Letter: a; e; ae
 * Name (de): Kleine ae-Ligatur
-* Name (en): Lowercase ae-ligature
+* Name (en): Lowercase ae ligature
 * Sample: [![ligature-ae](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/62/?cHash=81766a0e68169fc319c9604ff782f57c); [![ligature-ae-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/71/?cHash=03cf1f2adb4cf1a37e9a86f9f24547bf); [![ligature-ae-3](https://rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ae-3.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1290/24/?cHash=c74ceb872ebb117e5b802cb252b94c73)
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>2</kbd><kbd>3</kbd><kbd>0</kbd>
 * Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>0</kbd><kbd>E</kbd><kbd>6</kbd>
@@ -278,7 +286,7 @@ These variables are available (**required**):
 * Recognition: œ
 * Base Letter: o; e; oe
 * Name (de): Kleine oe-Ligatur
-* Name (en): Lowercase oe-ligature
+* Name (en): Lowercase oe ligature
 * Sample: [![ligature-oe](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1290/658/?cHash=5c425b86dd4c7f8d3dd3530ed9e417c4); [![ligature-oe-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-oe-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/76/?cHash=6b64adf203a7f3962d23e246f54fa8cc)
 * Shortcut (Windows): <kbd>Alt</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>5</kbd><kbd>6</kbd>
 * Shortcut (Linux): <kbd>Strg</kbd>+<kbd>Shift</kbd>+<kbd>U</kbd>+<kbd>0</kbd><kbd>1</kbd><kbd>5</kbd><kbd>3</kbd>
@@ -287,14 +295,14 @@ These variables are available (**required**):
 * Recognition: ij
 * Base Letter: i; j; ij
 * Name (de): Kleine ij-Ligatur
-* Name (en): Lowercase ij-ligature
+* Name (en): Lowercase ij ligature
 * Sample: [![ligature-ij](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-ij.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/71/?cHash=03cf1f2adb4cf1a37e9a86f9f24547bf)
 
 ## ligature-que
 * Recognition: que
 * Base Letter: q; u; e; que; B
 * Name (de): Lateinische "-que"-Ligatur
-* Name (en): Latin "-que"-ligature
+* Name (en): Latin "-que" ligature
 * Sample: [![ligature-que](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1323/128/?cHash=7c23ded2575dbba798aac603336aa5fc);[![ligature-que-2](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-que-2.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1830/83/?cHash=23aaee411780453f9fae8b8b75796a9e)
 
 ## section-mark
