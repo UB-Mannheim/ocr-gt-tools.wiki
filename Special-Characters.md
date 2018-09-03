@@ -207,7 +207,7 @@ These variables are available (**required**):
 * Base Letter: st; s; t
 * Name (de): st-ligatur mit scharfem S
 * Name (en): st ligature with sharp s
-* Sample: [![ligature-st](https://cdn.rawgit.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
+* Sample: [![ligature-st](https://raw.githubusercontent.com/UB-Mannheim/ubma-screenshots/master/ocr-characters/ligature-st.png)](http://digi.bib.uni-mannheim.de/seitenansicht_suche/dlf/1306/232/?cHash=fb383eb6b3bf8833a316c10204434a86)
 
 ## ligature-ff
 
